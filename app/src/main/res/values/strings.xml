@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepSeek 余额</string>
+    <string name="widget_name_2x2">DeepSeek 余额 · 2×2 方形</string>
+    <string name="widget_name_4x1">DeepSeek 余额 · 4×1 横排</string>
+    <string name="widget_name_4x2">DeepSeek 余额 · 4×2 宽卡</string>
+    <string name="widget_desc_2x2">极客方形卡片，超大余额数字与一键立即刷新</string>
+    <string name="widget_desc_4x1">极简横排紧凑条，单行展示余额、状态与刷新</string>
+    <string name="widget_desc_4x2">宽幅仪表卡片，完整呈现余额、今日消耗、预计天数与快捷充值</string>
+    <string name="refresh_desc">立即刷新余额</string>
+    <string name="topup_desc">前往 DeepSeek 充值</string>
+    <string name="paste_desc">粘贴剪贴板密钥</string>
+    <string name="toggle_visibility_desc">显示或隐藏 API Key</string>
+</resources>

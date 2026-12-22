@@ -1,0 +1,19 @@
+# Gradle / build outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration (SDK path, machine-specific settings)
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+*.env
