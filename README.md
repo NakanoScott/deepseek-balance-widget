@@ -59,7 +59,7 @@ export ANDROID_HOME=/path/to/android-sdk
 - `app/src/main/java/com/geek/deepseekbalance/widget/` — 三种 `AppWidgetProvider`、`RemoteViews` 渲染与 7 日柱状图 Bitmap 生成
 - `app/src/main/java/com/geek/deepseekbalance/ui/` — 主配置界面、控制台 WebView 同步页、自绘用量柱状图
 
-详细模块说明见 [MODULE_GUIDE.md](MODULE_GUIDE.md)，开发交接与验证记录见 [handoff.md](handoff.md)。
+详细模块说明见 [MODULE_GUIDE.md](MODULE_GUIDE.md)，配色与卡片风格规范见 [design.md](design.md)，开发交接与验证记录见 [handoff.md](handoff.md)。
 
 ## 技术栈
 
