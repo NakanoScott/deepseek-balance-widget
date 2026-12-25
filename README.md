@@ -22,7 +22,9 @@
 
 ## 截图
 
-（待补充）
+<p align="center">
+  <img src="docs/screenshots/preview.jpg" alt="DeepSeek Balance Widget 主界面与 2×2 小组件预览" width="320" />
+</p>
 
 ## 安装
 
